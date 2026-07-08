@@ -1,20 +1,25 @@
 {
   "payload": {
-    "version": 2,
-    "iat": "2026-06-16",
-    "expires": "2026-08-15",
+    "version": 3,
+    "iat": "2026-07-08",
+    "expires": "2026-09-15",
     "programs": {
       "crd-extractor": {
         "min_version": "5.5.0",
         "max_version": "5.8.99",
-        "valid_until": "2026-08-15"
+        "valid_until": "2026-09-15"
       },
       "a3d-tool": {
         "min_version": "1.0.0",
         "max_version": "1.99.99",
-        "valid_until": "2026-08-15"
+        "valid_until": "2026-09-15"
+      },
+      "testcase-generator": {
+        "min_version": "1.0.0",
+        "max_version": "1.99.99",
+        "valid_until": "2026-09-15"
       }
     }
   },
-  "signature": "WjZhpTqZu6HAjHVInNQeb/XvOSj7JxYly5GB2xgb7K1PFYMpdPVdd0at7E65VniSR0KywUXnuEVIkhJ7cRmDAQ=="
+  "signature": "AG2yN09ESeQn3tDaL7RLUQpVtDVL6RICasyuWWKoSXYy0QUdky1xj9SPfBWPqDs1vK5CIncmAXcEwW92MqHbDw=="
 }
