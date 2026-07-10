@@ -1,7 +1,7 @@
 {
   "payload": {
-    "version": 3,
-    "iat": "2026-07-08",
+    "version": 4,
+    "iat": "2026-07-10",
     "expires": "2026-09-15",
     "programs": {
       "crd-extractor": {
@@ -18,8 +18,13 @@
         "min_version": "1.0.0",
         "max_version": "1.99.99",
         "valid_until": "2026-09-15"
+      },
+      "docling-gui": {
+        "min_version": "1.0.0",
+        "max_version": "2.99.99",
+        "valid_until": "2026-09-15"
       }
     }
   },
-  "signature": "AG2yN09ESeQn3tDaL7RLUQpVtDVL6RICasyuWWKoSXYy0QUdky1xj9SPfBWPqDs1vK5CIncmAXcEwW92MqHbDw=="
+  "signature": "UiysqvzYJqUo4oy5q5eQtaCF5ffjgjrPo89fSc9gLvNgpzyOmVwHU0fO19OKtoRj4KNlUZAyygMcTwDe7zuXAA=="
 }
